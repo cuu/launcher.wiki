@@ -52,7 +52,7 @@ $ sudo su
 # reboot  
 ```
 
-#### Synchronize Home directory folder structure
+#### Synchronize folder structure
 
 ```
 mkdir -p /home/cpi/apps/emulators  
