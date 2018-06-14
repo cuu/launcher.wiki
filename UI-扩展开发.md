@@ -97,9 +97,9 @@ PC["Start"] = pygame.K_s
 ### 绘制 ###
 所有UI元素都是通过 **Draw()** 展现
 
-在 **Draw()** 中，有两个 surface 用来绘制，通常情况只需要用到 **CanvasHWND**，所有UI元素的**CanvasHWND**  一般是来自 **MainScreen**的 **CanvasHWND**
+在 **Draw()** 中，有两个 surface 用来绘制，通常情况只需要用到 **CanvasHWND** 并将**HWND** 设为nil,所有UI元素的**CanvasHWND**  一般是继承来自 **MainScreen**的 **CanvasHWND**
 
-如果 UI 元素需要 绘制私有 Surface , 则只需 让 **CanvasHWND** 成为私有Surface, **HWND** 代替原来 **CanvasHWND**的功能
+但如果 UI 元素需要 绘制私有 Surface , 则只需让 **CanvasHWND** 成为私有Surface, **HWND** 代替原来 **CanvasHWND**的功能
 然后通过 HWND的Blit 将私用 Surface 绘制在 HWND上以最终展现出来
 
 
