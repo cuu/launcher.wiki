@@ -105,3 +105,7 @@ So under normal circumstances ,**HWND** is always a nil
 
 
 Every folder containing **__init__.py** will be considered as an extension, and the program will automatically look for two functions, **Init** and **API**.
+
+----
+
+[HelloWorld Example](https://github.com/cuu/launcher/tree/develop/Menu/GameShell/10_Settings/HelloWorld)
