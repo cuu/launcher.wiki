@@ -25,10 +25,10 @@ def API(main_screen):
     OBJ.API(main_screen)
 ```
 
-Every extention needs an **APIOBJ ** class to be the enter point  
-to **Init** and **Call **later  
+Every extention needs an **APIOBJ** class to be the enter point  
+to **Init** and **Call** later  
  
-Init and API both have the main_screen as Argument , which is the main screen class for all GUI parts accessing
+**Init** and **API** both have the main_screen as the only Argument , which is the main screen class for all GUI parts accessing
 
 In APIOBJ's Init() ,mainly just initialize the Entry Page Class, eg: above is HelloWorldPage()
 
@@ -59,7 +59,6 @@ In **Draw()** there is two Surface for drawing, mostly I use **CanvasHWND** to d
 But When the UI element needs self custom Surface, it will shift **CanvasHWND** to **HWND**,and create custom surface on **CanvasHWND**,then Use Blit to draw to **HWND **  
 So under normal circumstances ,**HWND** is always a nil 
 
- 
 
 
 
