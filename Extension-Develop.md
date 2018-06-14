@@ -37,7 +37,7 @@ In APIOBJ's API(), We just Push the Page inited in Init() to be the front page o
 
 ### Next: Page ###
 
-The most core UI element is Page 
+The most core UI element is **Page** ,
 every extension is a child class of Page  
 
 Page has two CallBacks:  
