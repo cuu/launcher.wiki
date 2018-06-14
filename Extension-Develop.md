@@ -26,7 +26,7 @@ def API(main_screen):
 ```
 
 Every extension needs an **APIOBJ** class to be the enter point  
-to **Init** and **Call** later  
+to Init and Call later  
  
 **Init** and **API** both have the main_screen as the only Argument , which is the main screen class for all GUI parts accessing
 
