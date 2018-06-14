@@ -45,7 +45,7 @@ every extension is a child class of **Page**
 **Page** has two CallBacks:  
 
 **OnLoadCb**:  
-Invoked when Page is push to be the front ,normally we do some resets here
+Invoked when Page is pushed to be the front ,normally we do some resets here
 
 **OnReturnBackCb**:  
 Invoked when Page is pushed back from other page , like ReturnToUpLevelPage()
