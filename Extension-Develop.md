@@ -1,5 +1,5 @@
 
-## Extension Entry: ##  
+# Extension Entry: #  
 ```
 class APIOBJ(object):
 
@@ -35,13 +35,14 @@ In APIOBJ's Init() ,mainly just initialize the Entry Page Class, eg: above is He
 In APIOBJ's API(), We just Push the Page inited in Init() to be the front page of the PageStack, then leave all power to it 
 
 
-### Next: Page ###
+## Next: Page ##
 
 The most core UI element is **Page** ,
 every extension is a child class of **Page**  
 **Page** represents the area of middle screen ,besides the **TitleBar** and **FootBar**
 
-
+***
+### CallBacks ###  
 **Page** has two CallBacks:  
 
 **OnLoadCb**:  
@@ -50,6 +51,8 @@ Invoked when Page is pushed to be the front ,normally we do some resets here
 **OnReturnBackCb**:  
 Invoked when Page was pushed back from other page , like ReturnToUpLevelPage()
 
+***
+### Event ###  
 The core event handler is  **KeyDown(self,event)**, Since GameShell has no mouse but keypad, only key events need to be cared   
 
 In **KeyDown**, We Put All **GamePad** keys definations in  
@@ -91,10 +94,12 @@ PC["Start"] = pygame.K_s
 let the **config.py** to chose which keymap we'll use, There is just two keymaps, **GameShell** or **PC**   
 Then to compare **event.key** to **CurKeys** to run functions  
 
-
+***
+### Draw ###
 Every UI element showed up through **Draw()**
 
-In **Draw()** there is two Surface for drawing, mostly I use **CanvasHWND** to draw which is inherited from the **MainScreen**'s **CanvasHWND** 
+In **Draw()** there is two Surface for drawing, mostly I use **CanvasHWND** to draw which is inherited from the **MainScreen**'s **CanvasHWND**   
+
 But When the UI element needs self custom Surface, we need to shift **CanvasHWND** to **HWND**,and create custom surface on **CanvasHWND**,then Use Blit to draw to **HWND**  
 So under normal circumstances ,**HWND** is always a nil 
 
