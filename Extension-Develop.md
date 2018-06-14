@@ -42,7 +42,7 @@ every extension is a child class of **Page**
 **Page** represents the area of middle screen ,besides the **TitleBar** and **FootBar**
 
 
-Page has two CallBacks:  
+**Page** has two CallBacks:  
 
 **OnLoadCb**:  
 Invoked when Page is push to be the front ,normally we do some resets here
