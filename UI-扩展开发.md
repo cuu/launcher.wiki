@@ -103,8 +103,8 @@ PC["Start"] = pygame.K_s
 然后通过 HWND的Blit 将私用 Surface 绘制在 HWND上以最终展现出来
 
 
-每个包含 **__init__.py** 文件夹 都将被视化是 一个UI的扩展包
-Launcher 会自动导入这个 扩展包，并寻找其中的 **Init**和 **API**函数用以 初始化和 运行
+每个包含 **\_\_init\_\_.py** 文件夹 都将被视化是 一个UI的扩展包  
+**Launcher** 会自动导入(\_\_import\_\_)这个扩展包，并寻找其中的 **Init**和 **API**函数用以 初始化和 运行
 
 ----
 
