@@ -50,7 +50,7 @@ Invoked when Page is pushed to be the front ,normally we do some resets here
 **OnReturnBackCb**:  
 Invoked when Page is pushed back from other page , like ReturnToUpLevelPage()
 
-The core event handler is  **KeyDown(self,event)**, Since GameShell has no mouse ,just keydown events need to cared   
+The core event handler is  **KeyDown(self,event)**, Since GameShell has no mouse but keypad, only key events need to be cared   
 
 In **KeyDown**, We Put All **GamePad** keys definations in  
 > _sys.py/UI/keys_def.py_   
