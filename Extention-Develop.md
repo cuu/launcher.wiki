@@ -25,7 +25,7 @@ def API(main_screen):
     OBJ.API(main_screen)
 ```
 
-Every extention needs an **APIOBJ** class to be the enter point  
+Every extension needs an **APIOBJ** class to be the enter point  
 to **Init** and **Call** later  
  
 **Init** and **API** both have the main_screen as the only Argument , which is the main screen class for all GUI parts accessing
@@ -42,23 +42,26 @@ every extension is a child class of Page
 
 Page has two CallBacks:  
 
-OnLoadCb: 
+**OnLoadCb**:  
 Invoked when Page is push to be the front ,normally we do some resets here
 
-OnReturnBackCb: 
+**OnReturnBackCb**:  
 Invoked when Page is pushed back from other page , like ReturnToUpLevelPage()
 
-The core event handler is  **KeyDown(self,event)**, Since GameShell has no mouse ,just keydown events need to cared
-In **KeyDown**, We Put All **GamePad** keys definations in _sys.py/UI/keys_def.py_, let the config.py to chose which keymap we'll use, There is just two keymaps, **GameShell** or **PC** 
+The core event handler is  **KeyDown(self,event)**, Since GameShell has no mouse ,just keydown events need to cared   
+
+In **KeyDown**, We Put All **GamePad** keys definations in  
+> _sys.py/UI/keys_def.py_   
+
+let the **config.py** to chose which keymap we'll use, There is just two keymaps, **GameShell** or **PC**   
 Then to compare **event.key** to **CurKeys** to run functions  
 
 
 Every UI element showed up through **Draw()**
 
 In **Draw()** there is two Surface for drawing, mostly I use **CanvasHWND** to draw which is inherited from the **MainScreen**'s **CanvasHWND** 
-But When the UI element needs self custom Surface, it will shift **CanvasHWND** to **HWND**,and create custom surface on **CanvasHWND**,then Use Blit to draw to **HWND**  
+But When the UI element needs self custom Surface, we need to shift **CanvasHWND** to **HWND**,and create custom surface on **CanvasHWND**,then Use Blit to draw to **HWND**  
 So under normal circumstances ,**HWND** is always a nil 
 
 
-
-
+Every folder containing **__init__.py** will be considered as an extension, and the program will automatically look for two functions, **Init** and **API**.
