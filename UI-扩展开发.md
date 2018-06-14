@@ -53,7 +53,7 @@ def API(main_screen):
 ### 事件 ###  
 核心的事件只有一个，**KeyDown(self,event)** ,GameShell只有键盘没有鼠标，所以 按键事件是唯一需要关注的
 
-在 **KeyDown** 中， 所有 **GamePad** 的按键定义都在
+在**KeyDown** 事件中要用到的所有 **GamePad** 的按键定义都在
 > _sys.py/UI/keys_def.py_   
 
 ```
