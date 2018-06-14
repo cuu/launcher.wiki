@@ -109,3 +109,5 @@ PC["Start"] = pygame.K_s
 ----
 
 [HelloWorld Example](https://github.com/cuu/launcher/tree/develop/Menu/GameShell/10_Settings/HelloWorld)
+
+上述的 HelloWorld 文件夹 如果移入 Menu/GameShell/ 下则变成顶层菜单项，即使没有图标 Launcher 也会 自动 生成 以首2个字母为内容的图标  
