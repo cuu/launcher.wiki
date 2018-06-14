@@ -25,7 +25,7 @@ def API(main_screen):
     OBJ.API(main_screen)
 ```
 
-Every extention needs an **APIOBJ **class to be the enter point  
+Every extention needs an **APIOBJ ** class to be the enter point  
 to **Init** and **Call **later  
  
 Init and API both have the main_screen as Argument , which is the main screen class for all GUI parts accessing
