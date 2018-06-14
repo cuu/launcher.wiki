@@ -49,14 +49,14 @@ OnReturnBackCb:
 Invoked when Page is pushed back from other page , like ReturnToUpLevelPage()
 
 The core event handler is  **KeyDown(self,event)**, Since GameShell has no mouse ,just keydown events need to cared
-In **KeyDown**, We Put All **GamePad** keys definations in _sys.py/UI/keys_def.py_, let the config.py to chose which keymap we'll use, There is just two keymaps, **GameShell** or **PC ** 
+In **KeyDown**, We Put All **GamePad** keys definations in _sys.py/UI/keys_def.py_, let the config.py to chose which keymap we'll use, There is just two keymaps, **GameShell** or **PC** 
 Then to compare **event.key** to **CurKeys** to run functions  
 
 
-Every UI element showed up through **Draw() **
+Every UI element showed up through **Draw()**
 
-In **Draw()** there is two Surface for drawing, mostly I use **CanvasHWND** to draw which is inherited from the **MainScreen**'s **CanvasHWND ** 
-But When the UI element needs self custom Surface, it will shift **CanvasHWND** to **HWND**,and create custom surface on **CanvasHWND**,then Use Blit to draw to **HWND **  
+In **Draw()** there is two Surface for drawing, mostly I use **CanvasHWND** to draw which is inherited from the **MainScreen**'s **CanvasHWND** 
+But When the UI element needs self custom Surface, it will shift **CanvasHWND** to **HWND**,and create custom surface on **CanvasHWND**,then Use Blit to draw to **HWND**  
 So under normal circumstances ,**HWND** is always a nil 
 
 
