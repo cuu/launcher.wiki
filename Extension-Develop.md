@@ -28,7 +28,7 @@ def API(main_screen):
 Every extension needs an **APIOBJ** class to be the enter point  
 to Init and Call later  
  
-**Init** and **API** both have the main_screen as the only Argument , which is the main screen class for all GUI parts accessing
+**Init** and **API** both have the main_screen as the ↪️ only Argument , which is the **MainScreen** class for accessing of all GUI parts 
 
 In APIOBJ's Init() ,mainly just initialize the Entry Page Class, eg: above is HelloWorldPage()
 
