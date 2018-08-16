@@ -20,12 +20,10 @@ systemctl enable bluetooth
 reboot
 
 ```
+使用rc.local 启动蓝牙烧录 
+rc.local在debian9上要重新启用，默认是被遗弃状态
 
-use rc.local to auto set bluetooth everytime rebooted
-
-rc.local is being deprecated in debian9 ,so first get it back
-
-
+---------
 加两行  `/etc/systemd/system/dbus-org.bluez.service` 
 ```
 Restart=always
