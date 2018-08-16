@@ -26,13 +26,13 @@ use rc.local to auto set bluetooth everytime rebooted
 rc.local is being deprecated in debian9 ,so first get it back
 
 
-add two lines in  `/etc/systemd/system/dbus-org.bluez.service` 
+加两行  `/etc/systemd/system/dbus-org.bluez.service` 
 ```
 Restart=always
 RestartSec=3
 ```
 
-under [Service] section
-after line `ProtectSystem=full` 
+[Service] 部分
+`ProtectSystem=full`  这行之后 
 
-to prevent bluetoothd unexpected crash
+clockwork os 0.1 debian9的 blueZ 在某些时候有极小概率crash
