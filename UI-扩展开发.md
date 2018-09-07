@@ -109,7 +109,7 @@ PC["Start"] = pygame.K_s
 ----
 
 
-```
+```python
 # -*- coding: utf-8 -*- 
 
 import pygame
