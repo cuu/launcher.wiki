@@ -1,5 +1,5 @@
 # 扩展入口类: #  
-```
+```python
 class APIOBJ(object):
 
     _Page = None
