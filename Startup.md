@@ -21,7 +21,7 @@ Music based on **mpd**
 #### GameShell Launcher Development environment setup:  
 
 Host os: debian9.4 netinst   
-WM: TWM  
+WM: Awesome  
 
 #### Install dependencies
 
