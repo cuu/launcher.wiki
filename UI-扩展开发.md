@@ -280,7 +280,7 @@ class HelloWorldPage(Page):
         
     def ScrollDown(self):
         dis = 10
-        if abs(self._Scrolled) <  (self._BGheight - self._Height)/2 + 0:
+        if abs(self._Scrolled) <  int( (self._BGheight - self._Height)/2 + 0):
             self._PosY -= dis
             self._Scrolled -= dis
         
