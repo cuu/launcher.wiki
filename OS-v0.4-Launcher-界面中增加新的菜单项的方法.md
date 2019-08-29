@@ -14,7 +14,7 @@
 
 所有的菜单项在 v0.4的os image中，都放在 GameShell的 **/home/cpi/apps/Menu**下,`Reload UI` 之后就能显示
 
-同时使用
+运行之后使用
 > cat /tmp/x.log  
 
 命令可以准确实时的看到 脚本 执行的任何 STDOUT的输出，便于调试
