@@ -18,3 +18,12 @@
 > cat /tmp/x.log  
 
 命令可以准确实时的看到 脚本 执行的任何 STDOUT的输出，便于调试
+
+
+### .sh格式
+传统bash脚本都可以
+```
+#!/bin/bash
+
+echo "Hi"
+```
