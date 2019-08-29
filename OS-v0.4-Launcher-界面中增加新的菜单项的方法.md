@@ -13,3 +13,8 @@
 **HelloWorld.sh**中的当前工作目录就是 它的当前目录 **HelloWorld**
 
 所有的菜单项在 v0.4的os image中，都放在 GameShell的 **/home/cpi/apps/Menu**下
+
+同时使用
+> cat /tmp/x.log  
+
+命令可以准确实时的看到 脚本 执行的任何 STDOUT的输出，便于调试
